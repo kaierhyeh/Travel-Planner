@@ -30,3 +30,6 @@ This is a smart travel assistant powered by **Google Gemini AI**. It generates p
 - Vite
 - TypeScript
 - Tailwind CSS
+
+## 📄 License
+Licensed under the [Apache License 2.0](LICENSE).
